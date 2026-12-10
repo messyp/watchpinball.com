@@ -248,6 +248,18 @@ body[data-release="pre"] .only-live{display:none}
 /* A line and room between the size section and Everything you'd expect. */
 .tiny{padding-block:clamp(64px,8vw,112px)}
 .more{padding-block:clamp(56px,7vw,96px);border-top:1px solid #34343f}
+
+/* More from Beautiful Distraction */
+.family{padding-block:clamp(48px,6vw,80px) clamp(32px,4vw,56px)}
+.family h2{font:900 clamp(26px,3vw,40px)/1.05 var(--display);letter-spacing:.01em;text-transform:uppercase;margin-bottom:clamp(20px,3vw,32px)}
+.family ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2vw,24px)}
+.family a{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;align-items:center;height:100%;padding:18px;border:1px solid var(--line);border-radius:18px;background:var(--panel);text-decoration:none;transition:border-color .2s}
+.family a:hover{border-color:var(--brand)}
+.family img{width:72px;height:72px;border-radius:50%}
+.family b{display:block;font:700 22px/1.1 var(--display);letter-spacing:.02em;text-transform:uppercase}
+.family span{display:block;color:var(--dim);font-size:15px;line-height:1.4;margin-top:4px}
+.family em{display:block;font-style:normal;font-size:14px;font-weight:600;color:var(--brand);margin-top:8px}
+@media (max-width:900px){.family ul{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body data-release="live">
@@ -435,6 +447,17 @@ body[data-release="pre"] .only-live{display:none}
 </main>
 
 <nav class="lineup" aria-label="The tables"><a class="arch" href="#cosmic" style="--t:#2fe3ff;--outline:polygon(0.00% 7.95%,2.00% 6.35%,2.83% 5.71%,3.83% 5.13%,4.33% 4.87%,5.00% 4.55%,6.00% 4.10%,10.00% 2.56%,11.17% 2.18%,12.50% 1.79%,14.00% 1.41%,14.83% 1.22%,21.17% 0.00%,76.00% 0.00%,79.00% 0.58%,80.83% 0.96%,82.00% 1.22%,83.67% 1.60%,85.17% 1.99%,86.50% 2.37%,87.33% 2.63%,88.50% 3.01%,89.50% 3.40%,93.50% 5.45%,95.17% 6.41%,95.83% 6.86%,97.17% 7.88%,97.67% 8.33%,98.33% 9.04%,99.00% 9.94%,99.17% 10.19%,99.50% 10.90%,99.67% 11.28%,99.83% 11.86%,99.83% 100.00%,0.00% 100.00%)"><img src="assets/tables/cosmic.jpg" alt="The Cosmic table" width="600" height="1560"></a><a class="arch" href="#clockwork" style="--t:#e0b566;--outline:polygon(0.17% 11.86%,0.33% 11.35%,0.50% 10.90%,1.00% 9.94%,1.33% 9.49%,2.17% 8.53%,2.50% 8.21%,3.00% 7.76%,4.00% 6.99%,4.83% 6.41%,6.17% 5.64%,6.67% 5.38%,8.00% 4.74%,11.33% 3.46%,13.00% 2.95%,13.67% 2.76%,15.67% 2.24%,17.17% 1.92%,19.17% 1.54%,20.33% 1.35%,21.17% 1.22%,23.67% 0.90%,24.83% 0.77%,27.33% 0.58%,28.50% 0.51%,29.83% 0.45%,70.17% 0.45%,71.50% 0.51%,72.67% 0.58%,75.17% 0.77%,76.33% 0.90%,78.83% 1.22%,79.67% 1.35%,80.83% 1.54%,82.83% 1.92%,84.33% 2.24%,86.33% 2.76%,87.00% 2.95%,87.83% 3.21%,88.83% 3.53%,91.83% 4.68%,92.67% 5.06%,93.83% 5.64%,94.83% 6.22%,95.33% 6.54%,96.00% 6.99%,96.83% 7.63%,97.50% 8.21%,98.00% 8.72%,98.50% 9.29%,98.83% 9.74%,99.17% 10.26%,99.50% 10.90%,99.83% 11.92%,99.83% 100.00%,0.17% 100.00%)"><img src="assets/tables/clockwork.jpg" alt="The Clockwork table" width="600" height="1560"></a><a class="arch" href="#sugar" style="--t:#ff6fb2;--outline:polygon(0.33% 12.63%,0.50% 11.67%,0.67% 11.15%,0.83% 10.77%,1.17% 10.13%,1.67% 9.42%,2.33% 8.59%,3.00% 8.01%,4.50% 6.86%,5.17% 6.41%,6.17% 5.83%,7.17% 5.32%,7.83% 5.00%,9.17% 4.42%,10.50% 3.91%,12.00% 3.40%,12.83% 3.14%,14.17% 2.76%,15.67% 2.37%,16.83% 2.12%,19.83% 1.54%,20.67% 1.41%,22.00% 1.22%,23.50% 1.03%,25.33% 0.83%,27.00% 0.71%,28.00% 0.64%,29.33% 0.58%,31.83% 0.51%,71.17% 0.51%,74.00% 0.71%,75.50% 0.83%,76.67% 0.96%,80.33% 1.47%,82.00% 1.79%,84.17% 2.24%,86.00% 2.69%,87.33% 3.08%,88.17% 3.33%,89.67% 3.85%,91.50% 4.55%,92.50% 5.00%,94.83% 6.15%,95.17% 6.35%,96.17% 6.99%,96.83% 7.44%,97.33% 7.82%,98.17% 8.53%,98.50% 8.85%,99.00% 9.36%,99.17% 9.55%,99.50% 10.00%,100.00% 10.77%,100.00% 100.00%,0.33% 100.00%)"><img src="assets/tables/sugar.jpg" alt="The Sugar Rush table" width="600" height="1560"></a><a class="arch" href="#haunted" style="--t:#ffd27a;--outline:polygon(0.00% 9.17%,3.67% 6.22%,4.33% 5.71%,5.00% 5.32%,5.50% 5.06%,6.50% 4.62%,11.67% 2.63%,12.50% 2.37%,13.17% 2.18%,14.17% 1.92%,15.00% 1.73%,23.67% 0.00%,63.33% 0.00%,72.17% 0.51%,73.17% 0.58%,74.83% 0.71%,77.17% 0.96%,77.67% 1.03%,79.00% 1.22%,79.83% 1.35%,81.33% 1.60%,82.33% 1.79%,83.83% 2.12%,84.67% 2.31%,86.83% 2.88%,88.50% 3.40%,90.33% 4.04%,90.50% 4.10%,92.17% 4.81%,93.33% 5.38%,93.83% 5.64%,95.17% 6.41%,95.83% 6.86%,97.00% 7.76%,97.50% 8.21%,97.83% 8.53%,98.33% 9.04%,99.00% 9.94%,99.50% 10.90%,99.67% 11.35%,99.83% 11.86%,99.83% 100.00%,0.00% 100.00%)"><img src="assets/tables/haunted.jpg" alt="The Haunted table" width="600" height="1560"></a><a class="arch" href="#treasure" style="--t:#46e0cf;--outline:polygon(0.00% 9.17%,3.67% 6.15%,4.17% 5.77%,4.83% 5.38%,5.83% 4.87%,7.83% 4.04%,10.67% 2.95%,12.00% 2.50%,12.67% 2.31%,14.67% 1.79%,23.67% 0.00%,65.33% 0.00%,73.00% 0.58%,74.67% 0.71%,76.50% 0.90%,78.50% 1.15%,80.17% 1.41%,82.83% 1.92%,84.33% 2.24%,85.83% 2.63%,87.83% 3.21%,88.83% 3.53%,91.83% 4.68%,93.17% 5.32%,93.67% 5.58%,95.33% 6.54%,96.17% 7.12%,96.83% 7.63%,97.50% 8.21%,98.00% 8.72%,98.50% 9.29%,98.83% 9.74%,99.17% 10.26%,99.50% 10.90%,99.83% 11.92%,99.83% 100.00%,0.00% 100.00%)"><img src="assets/tables/treasure.jpg" alt="The Treasure table" width="600" height="1560"></a></nav>
+
+<section class="family" aria-labelledby="family-h">
+  <div class="wrap">
+    <h2 id="family-h">More from Beautiful Distraction</h2>
+    <ul>
+      <li><a href="https://apps.apple.com/app/id6829541408"><img src="assets/more/brickstorm.png" alt="" width="72" height="72" loading="lazy"><div><b>Brickstorm</b><span>Arcade brick breaker: five towers and an endless storm on your wrist.</span><em>View on the App Store</em></div></a></li>
+      <li><a href="https://watchmaze.com"><img src="assets/more/watch-maze.png" alt="" width="72" height="72" loading="lazy"><div><b>Watch Maze</b><span>Marble maze puzzles: turn the crown, tilt your wrist, roll the ball home.</span><em>See Watch Maze</em></div></a></li>
+      <li><a href="https://watchtoys.app"><img src="assets/more/watch-toys.png" alt="" width="72" height="72" loading="lazy"><div><b>Watch Toys</b><span>Twenty tactile toys and little games, on your iPhone and your wrist.</span><em>Coming soon</em></div></a></li>
+    </ul>
+  </div>
+</section>
 
 <footer class="foot">
   <div class="wrap">
